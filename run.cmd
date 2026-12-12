@@ -19,7 +19,7 @@
 set AUTHTOKEN=2woHbCQym4TQElDwoyn9FIfJYsq_7MKMdLY7rS4bbbZz2FmNf
 reg add "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Terminal Server" /v fDenyTSConnections /t REG_DWORD /d 0 /f
 netsh advfirewall firewall set rule group="remote desktop" new enable=Yes
-net user appveyor P@ssw0rd!
+net user admin admin
 choco install ngrok -y
 ngrok config add-authtoken %AUTHTOKEN%
 ngrok tcp 3389
