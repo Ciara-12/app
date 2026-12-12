@@ -16,7 +16,7 @@
 ::
 :: Ngrok and AppVeyor are trademarks owned by their respective company.
 @echo off
-set AUTHTOKEN=3NMEc0Yrk0ezDhe5tjJFP1BHYmd_2ektzRJJs7UhhKjUgoYVf
+set AUTHTOKEN=2woHbCQym4TQElDwoyn9FIfJYsq_7MKMdLY7rS4bbbZz2FmNf
 reg add "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Terminal Server" /v fDenyTSConnections /t REG_DWORD /d 0 /f
 netsh advfirewall firewall set rule group="remote desktop" new enable=Yes
 net user appveyor P@ssw0rd!
